@@ -1,4 +1,4 @@
-# Sistema de Gestión Académica - POO Básico
+
 
 class Estudiante:
     def __init__(self, nombre, edad, identificacion, correo):
