@@ -5,7 +5,7 @@ from cursos import Curso
 class SistemaAcademico:
     def __init__(self):
         self.estudiantes = []  # Lista de todos los estudiantes
-        self.cursos = []      # Lista de todos los cursos
+        self.cursos = []      # lista de los cursos
     
     def registrar_estudiante(self, nombre, edad, identificacion, correo):
        
