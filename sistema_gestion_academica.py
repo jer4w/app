@@ -1,11 +1,15 @@
 from estudiantes import Estudiante
 from cursos import Curso
+import json
+import os
 
 
 class SistemaAcademico:
     def __init__(self):
         self.estudiantes = []  # Lista de todos los estudiantes
-        self.cursos = []      # lista de los cursos
+        self.cursos = []
+        self.archivo_cursos = "cursos.json"
+        self.archivo_estudinates = "estudiantes.json"
     
     def registrar_estudiante(self, nombre, edad, identificacion, correo):
        
