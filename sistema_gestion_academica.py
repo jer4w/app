@@ -224,7 +224,7 @@ class SistemaAcademico:
             
             elif opcion == "5":
                 codigo_curso = input("Código del curso: ")
-                nota_minima = float(input("Nota mínima aprobatoria (ej: 3.0): "))
+                nota_minima = float(input("Nota mínima aprobatoria: 3.0 "))
                 
                 curso = self.obtener_curso_por_codigo(codigo_curso)
                 if curso:
